@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina PDF Reader",
+  "description": "A minimalistic PDF reader with built-in AI translation and high-quality text-to-speech powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
